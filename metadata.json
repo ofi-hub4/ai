@@ -1,0 +1,8 @@
+{
+  "name": "EduNexus Offline Learning Hub",
+  "description": "A comprehensive offline-first educational platform with role-based access, lesson management, and an AI tutor powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
